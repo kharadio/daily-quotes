@@ -1,0 +1,11 @@
+{
+  "appId": "com.dailyquotes.app",
+  "appName": "Daily Quotes",
+  "webDir": "build",
+  "bundledWebRuntime": false,
+  "plugins": {
+    "Storage": {
+      "group": "DailyQuotesStorage"
+    }
+  }
+}

@@ -1,0 +1,105 @@
+/* src/pages/Favorites.css */
+.favorites-content {
+  --background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+}
+
+.favorites-container {
+  min-height: 100%;
+  padding: 20px 0;
+}
+
+.favorites-header {
+  text-align: center;
+  padding: 20px;
+  color: white;
+  animation: fadeIn 0.5s ease-in;
+}
+
+.favorites-header h3 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin: 0;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.favorites-list {
+  padding: 0 10px 20px 10px;
+}
+
+.favorite-item {
+  animation: slideUp 0.5s ease-out both;
+}
+
+.empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 70vh;
+  text-align: center;
+  padding: 20px;
+  color: white;
+}
+
+.empty-icon {
+  font-size: 80px;
+  margin-bottom: 20px;
+  opacity: 0.7;
+  animation: float 3s ease-in-out infinite;
+}
+
+.empty-state h2 {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.empty-state p {
+  font-size: 1rem;
+  opacity: 0.9;
+  max-width: 300px;
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@media (max-width: 576px) {
+  .favorites-header h3 {
+    font-size: 1rem;
+  }
+  
+  .empty-icon {
+    font-size: 60px;
+  }
+  
+  .empty-state h2 {
+    font-size: 1.3rem;
+  }
+}
